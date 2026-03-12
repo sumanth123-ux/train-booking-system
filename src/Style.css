@@ -1,0 +1,36 @@
+body{
+font-family:Arial;
+background:linear-gradient(120deg,#1e3c72,#2a5298);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:10px;
+width:350px;
+text-align:center;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#4CAF50;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+.train-item{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
